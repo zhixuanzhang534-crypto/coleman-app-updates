@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "9.0",
-  "notes": "13个分类离线测试视频+更新多源取最新",
+  "versionCode": 13,
+  "versionName": "13.0",
+  "notes": "内容库实时更新：视频服务器实时加，软件不用更新",
   "url": "https://coleman-works.duckdns.org:28267/night/coleman-night.apk",
   "urls": [
     "https://cdn.jsdelivr.net/gh/zhixuanzhang534-crypto/coleman-app-updates@main/coleman-night.apk.b64",
@@ -10,6 +10,6 @@
     "https://coleman-works.duckdns.org:28267/night/coleman-night.apk",
     "https://170.23.97.122:28267/night/coleman-night.apk"
   ],
-  "size": 1873402,
-  "sha256": "6826db3ef4997a979ea6cc402fce20e11d9b958868efa68dd23d953181ee2233"
+  "size": 1877498,
+  "sha256": "c97503a83f987fc3bcce873e1775408b5387b9085b31b82c5f2e321469995e9c"
 }
