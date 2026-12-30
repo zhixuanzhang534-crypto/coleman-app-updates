@@ -1,0 +1,15 @@
+{
+  "versionCode": 7,
+  "versionName": "7.0",
+  "notes": "更新源改多源：国内CDN优先不用开节点",
+  "url": "https://coleman-works.duckdns.org:28267/night/coleman-night.apk",
+  "urls": [
+    "https://cdn.jsdelivr.net/gh/zhixuanzhang534-crypto/coleman-app-updates@main/coleman-night.apk.b64",
+    "https://fastly.jsdelivr.net/gh/zhixuanzhang534-crypto/coleman-app-updates@main/coleman-night.apk.b64",
+    "https://gcore.jsdelivr.net/gh/zhixuanzhang534-crypto/coleman-app-updates@main/coleman-night.apk.b64",
+    "https://coleman-works.duckdns.org:28267/night/coleman-night.apk",
+    "https://170.23.97.122:28267/night/coleman-night.apk"
+  ],
+  "size": 762717,
+  "sha256": "aea1b79888db3c3fc73ce09719fdbd5b067189e75bd53946a5ba6f10e6836c21"
+}
