@@ -1,15 +1,16 @@
 {
-  "versionCode": 16,
-  "versionName": "16.0",
-  "notes": "去掉顶部栏和测试视频区，内容库扩到16条",
+  "versionCode": 17,
+  "versionName": "17.0",
+  "notes": "更新包校验防旧缓存装回旧版",
   "url": "https://coleman-works.duckdns.org:28267/night/coleman-night.apk",
   "urls": [
+    "https://coleman-works.duckdns.org:28267/night/coleman-night.apk",
+    "https://170.23.97.122:28267/night/coleman-night.apk",
+    "https://testingcf.jsdelivr.net/gh/zhixuanzhang534-crypto/coleman-app-updates@main/coleman-night.apk.b64",
     "https://cdn.jsdelivr.net/gh/zhixuanzhang534-crypto/coleman-app-updates@main/coleman-night.apk.b64",
     "https://fastly.jsdelivr.net/gh/zhixuanzhang534-crypto/coleman-app-updates@main/coleman-night.apk.b64",
-    "https://gcore.jsdelivr.net/gh/zhixuanzhang534-crypto/coleman-app-updates@main/coleman-night.apk.b64",
-    "https://coleman-works.duckdns.org:28267/night/coleman-night.apk",
-    "https://170.23.97.122:28267/night/coleman-night.apk"
+    "https://gcore.jsdelivr.net/gh/zhixuanzhang534-crypto/coleman-app-updates@main/coleman-night.apk.b64"
   ],
   "size": 1877498,
-  "sha256": "1076fe80fea1cd4801a7a0b6c5389fdca2bc5edacf0dafc6ae7492283cd48477"
+  "sha256": "cb36f4379ab358d45599a7e31f8bb9190ab81e4dc0852dcaf2808a0d382daadd"
 }
