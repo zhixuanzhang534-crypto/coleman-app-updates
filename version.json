@@ -1,16 +1,16 @@
 {
-  "versionCode": 20,
-  "versionName": "20.0",
-  "notes": "网站分类+大类细分+动漫3DAI",
+  "versionCode": 21,
+  "versionName": "21.0",
+  "notes": "AI短剧黄果入口",
   "url": "https://coleman-works.duckdns.org:28267/night/coleman-night.apk",
   "urls": [
     "https://coleman-works.duckdns.org:28267/night/coleman-night.apk",
     "https://170.23.97.122:28267/night/coleman-night.apk",
-    "https://testingcf.jsdelivr.net/gh/zhixuanzhang534-crypto/coleman-app-updates@main/coleman-night-v20.apk.b64",
-    "https://cdn.jsdelivr.net/gh/zhixuanzhang534-crypto/coleman-app-updates@main/coleman-night-v20.apk.b64",
-    "https://fastly.jsdelivr.net/gh/zhixuanzhang534-crypto/coleman-app-updates@main/coleman-night-v20.apk.b64",
-    "https://gcore.jsdelivr.net/gh/zhixuanzhang534-crypto/coleman-app-updates@main/coleman-night-v20.apk.b64"
+    "https://testingcf.jsdelivr.net/gh/zhixuanzhang534-crypto/coleman-app-updates@main/coleman-night-v21.apk.b64",
+    "https://cdn.jsdelivr.net/gh/zhixuanzhang534-crypto/coleman-app-updates@main/coleman-night-v21.apk.b64",
+    "https://fastly.jsdelivr.net/gh/zhixuanzhang534-crypto/coleman-app-updates@main/coleman-night-v21.apk.b64",
+    "https://gcore.jsdelivr.net/gh/zhixuanzhang534-crypto/coleman-app-updates@main/coleman-night-v21.apk.b64"
   ],
   "size": 1877498,
-  "sha256": "68b7c16753e123216de2528e63206f38f07b98ffd5e35da2df745f7d8815668f"
+  "sha256": "27fb2c959dc1508a40fbd788da48669c7e93201c08fbdd422ab7c87d73e79561"
 }
