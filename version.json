@@ -1,16 +1,16 @@
 {
-  "versionCode": 18,
-  "versionName": "18.0",
-  "notes": "内容清单走CDN不用开节点拉列表",
+  "versionCode": 19,
+  "versionName": "19.0",
+  "notes": "苹果风封面卡片UI",
   "url": "https://coleman-works.duckdns.org:28267/night/coleman-night.apk",
   "urls": [
     "https://coleman-works.duckdns.org:28267/night/coleman-night.apk",
     "https://170.23.97.122:28267/night/coleman-night.apk",
-    "https://testingcf.jsdelivr.net/gh/zhixuanzhang534-crypto/coleman-app-updates@main/coleman-night-v18.apk.b64",
-    "https://cdn.jsdelivr.net/gh/zhixuanzhang534-crypto/coleman-app-updates@main/coleman-night-v18.apk.b64",
-    "https://fastly.jsdelivr.net/gh/zhixuanzhang534-crypto/coleman-app-updates@main/coleman-night-v18.apk.b64",
-    "https://gcore.jsdelivr.net/gh/zhixuanzhang534-crypto/coleman-app-updates@main/coleman-night-v18.apk.b64"
+    "https://testingcf.jsdelivr.net/gh/zhixuanzhang534-crypto/coleman-app-updates@main/coleman-night-v19.apk.b64",
+    "https://cdn.jsdelivr.net/gh/zhixuanzhang534-crypto/coleman-app-updates@main/coleman-night-v19.apk.b64",
+    "https://fastly.jsdelivr.net/gh/zhixuanzhang534-crypto/coleman-app-updates@main/coleman-night-v19.apk.b64",
+    "https://gcore.jsdelivr.net/gh/zhixuanzhang534-crypto/coleman-app-updates@main/coleman-night-v19.apk.b64"
   ],
   "size": 1877498,
-  "sha256": "c565211f6818943f646d52c85fbfc1632f66dbed9b529cd7a0d1497482f7b906"
+  "sha256": "d665961829c332604c66a8a09395cff900608176eb5cd82f6cb733c69c0f148d"
 }
