@@ -1,16 +1,16 @@
 {
-  "versionCode": 23,
-  "versionName": "23.0",
-  "notes": "阿Q图标+高级布局",
+  "versionCode": 24,
+  "versionName": "24.0",
+  "notes": "阿Q原图图标",
   "url": "https://coleman-works.duckdns.org:28267/night/coleman-night.apk",
   "urls": [
     "https://coleman-works.duckdns.org:28267/night/coleman-night.apk",
     "https://170.23.97.122:28267/night/coleman-night.apk",
-    "https://testingcf.jsdelivr.net/gh/zhixuanzhang534-crypto/coleman-app-updates@main/coleman-night-v23.apk.b64",
-    "https://cdn.jsdelivr.net/gh/zhixuanzhang534-crypto/coleman-app-updates@main/coleman-night-v23.apk.b64",
-    "https://fastly.jsdelivr.net/gh/zhixuanzhang534-crypto/coleman-app-updates@main/coleman-night-v23.apk.b64",
-    "https://gcore.jsdelivr.net/gh/zhixuanzhang534-crypto/coleman-app-updates@main/coleman-night-v23.apk.b64"
+    "https://testingcf.jsdelivr.net/gh/zhixuanzhang534-crypto/coleman-app-updates@main/coleman-night-v24.apk.b64",
+    "https://cdn.jsdelivr.net/gh/zhixuanzhang534-crypto/coleman-app-updates@main/coleman-night-v24.apk.b64",
+    "https://fastly.jsdelivr.net/gh/zhixuanzhang534-crypto/coleman-app-updates@main/coleman-night-v24.apk.b64",
+    "https://gcore.jsdelivr.net/gh/zhixuanzhang534-crypto/coleman-app-updates@main/coleman-night-v24.apk.b64"
   ],
-  "size": 2151930,
-  "sha256": "f349fbd39d9cb4eacc99f02f37ebbf982762418318328b822b904c93772d2ced"
+  "size": 2139642,
+  "sha256": "1a601cb140e2ab46548e38a4ee0738f54e7be03392f3ca79a9a1cd73c384e15b"
 }
