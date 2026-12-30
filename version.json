@@ -1,7 +1,7 @@
 {
-  "versionCode": 15,
-  "versionName": "15.0",
-  "notes": "返回按钮常驻加大，播放页顶部返回",
+  "versionCode": 16,
+  "versionName": "16.0",
+  "notes": "去掉顶部栏和测试视频区，内容库扩到16条",
   "url": "https://coleman-works.duckdns.org:28267/night/coleman-night.apk",
   "urls": [
     "https://cdn.jsdelivr.net/gh/zhixuanzhang534-crypto/coleman-app-updates@main/coleman-night.apk.b64",
@@ -11,5 +11,5 @@
     "https://170.23.97.122:28267/night/coleman-night.apk"
   ],
   "size": 1877498,
-  "sha256": "ba286454bfa08a10badec554a99b3055663f19605d7a506962ad49bcf577ae5f"
+  "sha256": "1076fe80fea1cd4801a7a0b6c5389fdca2bc5edacf0dafc6ae7492283cd48477"
 }
